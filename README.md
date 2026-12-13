@@ -32,3 +32,22 @@ cyber_shield = QuantumCyberShield(
 # Run continuous protection
 import asyncio
 asyncio.run(cyber_shield.activate_shield(duration=3600))  # 1 hour protection
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `ZERO TRUST IMPLEMENTATION`
+2. `AI THREAT HUNTING`
+3. `CORE  CYBER SHIELD FILES/`
+   - `1. Main Package Initialization`
+   - `2. Quantum Cyber Shield Core`
+   - `3. Elemental Cyber Defense Modules`
+   - `4. Threat Intelligence Engine`
+4. `CORE CYBER FILES/`
+   - `1. Main Package Initialization`
+5. `ENTERPRISE NETWORK DEFENSE`
+6. `SECURITY TESTING`
+7. `SG- Protecting  your digital Universe with Elemental Cyber Wisdom`
+8. `Installation`
+9. `Repository Structure`
